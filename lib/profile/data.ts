@@ -180,6 +180,13 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    date: "2026-10-27",
+    title:
+      "いわき市 高度データ利活用ひとづくりセミナー「生成AI活用ワークショップ〜基礎から実践まで」第2回「AIエージェントの実践活用」に講師として登壇しました",
+    source: "いわき市（受託運営：公益財団法人 日本数学検定協会）",
+    url: "https://iwaki-sangakukan.com/wp-content/uploads/2026/09/aiseminar_20261008-1027.pdf",
+  },
+  {
     date: "2026-10-01",
     title: "Macbee Planet、最高AI責任者と最高採用責任者を新設（CAIOに就任）",
     source: "PR TIMES（株式会社Macbee Planet）",
