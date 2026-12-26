@@ -27,11 +27,6 @@ export const careers: Career[] = [
     period: { en: "2025.12 - current", ja: "2025.12 - 現在" },
   },
   {
-    name: { en: "AIO Research Institute Inc.", ja: "AIO総研株式会社" },
-    role: { en: "Founder, CEO", ja: "創業者・代表取締役" },
-    period: { en: "2025.10 - current", ja: "2025.10 - 現在" },
-  },
-  {
     name: { en: "XTEM Inc.", ja: "エクステム株式会社" },
     role: { en: "Founder, CEO (Exited)", ja: "創業者・代表取締役（EXIT済）" },
     period: { en: "2024.10 - 2025.11", ja: "2024.10 - 2025.11" },
@@ -355,14 +350,14 @@ export const articles: Article[] = [
 export const SITE_URL = "https://www.kaino.me";
 
 // 内容を更新したら書き換える（sitemap と構造化データの更新日に使う）
-export const LAST_UPDATED = "2026-10-01";
+export const LAST_UPDATED = "2026-12-26";
 
 export const person = {
   name: { ja: "改野 由尚", en: "Yoshihisa Kaino" },
   kana: "かいの よしひさ",
   email: "yoshihisa.kaino@pref.co.jp",
   image: "/img/board.jpg",
-  birthYear: "2001",
+  birthDate: "2001-11-25",
   birthPlace: { ja: "兵庫県", en: "Hyogo, Japan" },
 };
 
@@ -385,7 +380,6 @@ export const sameAs = [
 // 現在の主な所属（構造化データの worksFor に使う）
 export const currentOrganizations = [
   { name: { ja: "株式会社プリファード", en: "Preferred Inc." }, url: "https://www.pref.co.jp/", role: { ja: "代表取締役", en: "CEO" } },
-  { name: { ja: "AIO総研株式会社", en: "AIO Research Institute Inc." }, url: "https://aiosoken.com/", role: { ja: "代表取締役", en: "CEO" } },
   { name: { ja: "株式会社Macbee Planet", en: "Macbee Planet, Inc." }, url: "https://macbee-planet.com/", role: { ja: "CAIO（最高AI責任者）", en: "CAIO (Chief AI Officer)" } },
   { name: { ja: "特定非営利活動法人ニュークリエイターオルグ", en: "newCreator.org" }, url: "https://newcreator.org/", role: { ja: "理事長", en: "Chairman" } },
   { name: { ja: "株式会社AdOps", en: "AdOps Inc." }, url: "https://adops.co.jp/", role: { ja: "パートナーCTO", en: "Partner CTO" } },
